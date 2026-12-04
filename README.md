@@ -12,24 +12,6 @@ Open to gameplay programming roles · Based in Kosovo
 
 ---
 
-## By the numbers
-
-| Number | What it means | Where |
-|---|---|---|
-| **10,000** | projectiles in flight at once for +8.2 ms of game-thread time | [Mass Entity Projectile System](https://enes-pacarizi-portfolio.vercel.app/projects/mass-entity-projectile/) |
-| **115x** | less replication time on idle actors (15 ms to 0.13 ms, 99% waste to 0%) | [UE5-NetDormancy-Demo](https://github.com/YyepPo/UE5-NetDormancy-Demo) |
-| **300+** | simulated bullets in flight with bullet drop, drawn in one draw call | [ASTRAL](https://enes-pacarizi-portfolio.vercel.app/projects/project-astral/) (Steam Early Access) |
-| **50+** | weapon attachments (and 15+ weapons) set up by designers with no code changes | [ASTRAL](https://enes-pacarizi-portfolio.vercel.app/projects/project-astral/) |
-| **~30%** | less network bandwidth after replication work | [War of Kosovo 2033](https://enes-pacarizi-portfolio.vercel.app/projects/project-wok/) |
-| **15-20%** | frame-rate cost removed by rebuilding the minimap | [War of Kosovo 2033](https://enes-pacarizi-portfolio.vercel.app/projects/project-wok/) |
-| **1 of 1** | programmers on a three-person team | [War of Kosovo 2033](https://enes-pacarizi-portfolio.vercel.app/projects/project-wok/) |
-| **29 ★** | on my open-source projectile plugin | [Data_Driven_Projectile](https://github.com/YyepPo/Data_Driven_Projectile) |
-
-Most of my professional work lives in studio Perforce depots, so the contribution graph below shows only part of it.
-
----
-
-## Proof
 
 ### Games
 
